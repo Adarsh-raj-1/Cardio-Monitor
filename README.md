@@ -1,47 +1,34 @@
-<h1> <img src="https://raw.githubusercontent.com/shsarv/Cardio-Monitor/main/static/heartlogo.png" width="50px" /> Cardio-Monitor</h1>
+# ❤️ Cardio Monitor
 
-**Ongoing Project**
+A Machine Learning-based web application that predicts the likelihood of heart disease based on patient health parameters. The application uses a trained prediction model with an accuracy of **92%**, providing quick and reliable risk assessments through a simple web interface.
 
-Cardio Monotor is a web app that helps you to find out whether you are at a risk of developing a heart disease. **the model used for prediction has the accuracy of 92%.**
-This is the project of Machine Learning (23BCE10811) Adarsh Pratap Singh.
+---
 
+## 🚀 Features
 
-<h3> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/49314d89b6a54b2750a130e2b56d5da310aa6552/icons/abstract.svg" width="30px" /> Abstract -  </h3> 
-Over the last few decades, heart disease is the most common cause of global death. So early detection of heart disease and continuous monitoring can reduce the mortality rate. The exponential growth of data from different sources such as wearable sensor devices used in Internet of Things health monitoring, streaming system and others have been generating an enormous amount of data on a continuous basis. The combination of streaming big data analytics and machine learning is a breakthrough technology that can have a significant impact in healthcare field especially early detection of heart disease. This technology can be more powerful and less expensive. To overcome this issue,realtime heart disease prediction system based on apache Spark/ real time input data which stand as a strong large scale distributed computing platform that can be used successfully for streaming data event against machine learning through in-memory computations. 
+- Predict heart disease risk using Machine Learning
+- User-friendly and responsive interface
+- Fast prediction results
+- Model accuracy of **92%**
+- Easy to use and lightweight application
 
-<h3> <img src="https://st.depositphotos.com/1008768/4671/i/950/depositphotos_46719249-stock-photo-demo-icon.jpg" width="30px" /> Demo </h3> 
-will be attatched soon.
+---
 
-![]()
+## 🛠️ Tech Stack
 
-<h3> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Flow_logo.svg/846px-Flow_logo.svg.png" width="30px" /> general working of this web application.</h3> 
+- Python
+- Flask
+- HTML
+- CSS
+- Scikit-learn
+- Pandas
+- NumPy
 
-![](https://raw.githubusercontent.com/shsarv/Cardio-Monitor/main/Input%20Data.png)
+---
 
+## 📂 Project Structure
 
-<h3>Technology Used. </h3> 
-<code><img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-ar21.svg" width="120px" /></code>
-<code><img src="https://www.vectorlogo.zone/logos/python/python-ar21.svg" width="120px" /></code>
-<code><img src="https://www.vectorlogo.zone/logos/mongodb/mongodb-ar21.svg" width="120px" /></code>
-<code><img src="https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/doc/logos/scikit-learn-logo.png" width="120px" /></code>
-<code><img src="https://raw.githubusercontent.com/rasbt/mlxtend/master/docs/sources/img/logo.png" width="120px" /></code>
-<br>
-<br>
-
-<h3>Future Technology to be Used. </h3> 
-<code><img src="https://miro.medium.com/max/1838/1*qgkjkj6BLVS1uD4mw_sTEg.png" width="120px" /></code>
-<code><img src="https://bigdatapath.files.wordpress.com/2019/04/1-4.jpg?w=698" width="120px" /></code>
-<code><img src="https://www.vectorlogo.zone/logos/mongodb/mongodb-ar21.svg" width="120px" /></code>
-<code><img src="https://www.vectorlogo.zone/logos/deepl/deepl-ar21.svg" width="120px" /></code>
-<br>
-<br>
-
-
-<h3>License</h3> 
-<img src="https://www.vectorlogo.zone/logos/mitedu/mitedu-ar21.svg" width="100px" />
-
-
-📂 Project Structure
+```text
 Cardio-Monitor/
 ├── app.py
 ├── prediction.py
@@ -51,15 +38,50 @@ Cardio-Monitor/
 ├── static/
 ├── requirements.txt
 └── README.md
+```
 
- 📈 Future Improvements
- 
-User authentication
-Doctor recommendation system
-Medical report generation (PDF)
-Cloud deployment
-Improved prediction model
+---
 
-👨‍💻 Developer
+## ⚙️ Installation
 
-Adarsh Pratap Singh
+```bash
+git clone https://github.com/your-username/Cardio-Monitor.git
+
+cd Cardio-Monitor
+
+pip install -r requirements.txt
+
+python app.py
+```
+
+Open your browser and visit:
+
+```
+http://127.0.0.1:5000/
+```
+
+---
+
+## 📈 Future Enhancements
+
+- User Authentication
+- Doctor Recommendation System
+- PDF Medical Report Generation
+- Cloud Deployment
+- Enhanced Machine Learning Model
+- Prediction History
+
+---
+
+## 👨‍💻 Developer
+
+**Adarsh Pratap Singh**
+
+B.E. Computer Science Engineering  
+Chandigarh University
+
+---
+
+## ⭐ Support
+
+If you found this project useful, consider giving it a **⭐ Star** on GitHub.
