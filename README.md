@@ -3,6 +3,7 @@
 **Ongoing Project**
 
 Cardio Monotor is a web app that helps you to find out whether you are at a risk of developing a heart disease. **the model used for prediction has the accuracy of 92%.**
+This is the project of Machine Learning (23BCE10811) Adarsh Pratap Singh.
 
 
 <h3> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/49314d89b6a54b2750a130e2b56d5da310aa6552/icons/abstract.svg" width="30px" /> Abstract -  </h3> 
@@ -39,4 +40,26 @@ will be attatched soon.
 <h3>License</h3> 
 <img src="https://www.vectorlogo.zone/logos/mitedu/mitedu-ar21.svg" width="100px" />
 
- Created By Adarsh Pratap Singh
+
+📂 Project Structure
+Cardio-Monitor/
+├── app.py
+├── prediction.py
+├── modelbuild.py
+├── heartmodel.pkl
+├── templates/
+├── static/
+├── requirements.txt
+└── README.md
+
+ 📈 Future Improvements
+ 
+User authentication
+Doctor recommendation system
+Medical report generation (PDF)
+Cloud deployment
+Improved prediction model
+
+👨‍💻 Developer
+
+Adarsh Pratap Singh
