@@ -78,7 +78,7 @@ http://127.0.0.1:5000/
 **Adarsh Pratap Singh**
 
 Computer Science Engineering  
-VIT Vellore
+VIT Bhopal
 
 ---
 
