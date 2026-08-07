@@ -77,8 +77,8 @@ http://127.0.0.1:5000/
 
 **Adarsh Pratap Singh**
 
-B.E. Computer Science Engineering  
-Chandigarh University
+Computer Science Engineering  
+VIT Vellore
 
 ---
 
